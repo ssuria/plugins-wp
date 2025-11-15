@@ -1,0 +1,59 @@
+# WordPress
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Environment files
+.env
+.env.local
+
+# Build files
+node_modules/
+vendor/
+*.min.js
+*.min.css
+*.map
+
+# Translation files (except POT template)
+languages/*.mo
+languages/*.po
+
+# Keep the POT template
+!languages/*.pot
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package files
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+tmp/
+temp/
+cache/

@@ -1,0 +1,200 @@
+/**
+ * Simple Math CAPTCHA - Frontend Styles
+ *
+ * @package SimpleMathCaptcha
+ */
+
+/* General CAPTCHA field styles */
+.smc-captcha-field {
+	margin: 15px 0;
+	padding: 15px;
+	background-color: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	clear: both;
+}
+
+.smc-captcha-label {
+	display: block;
+	margin-bottom: 8px;
+	font-weight: 600;
+	font-size: 14px;
+	color: #333;
+}
+
+.smc-captcha-question {
+	margin: 10px 0;
+	padding: 10px;
+	background-color: #fff;
+	border-left: 4px solid #0073aa;
+	font-size: 16px;
+	font-weight: 500;
+	color: #0073aa;
+}
+
+.smc-captcha-question strong {
+	font-size: 18px;
+}
+
+.smc-captcha-input-wrap {
+	margin: 10px 0 0;
+}
+
+.smc-captcha-input {
+	width: 100%;
+	max-width: 200px;
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 16px;
+	line-height: 1.5;
+	transition: border-color 0.2s ease-in-out;
+}
+
+.smc-captcha-input:focus {
+	outline: none;
+	border-color: #0073aa;
+	box-shadow: 0 0 0 1px #0073aa;
+}
+
+.smc-captcha-input:invalid {
+	border-color: #dc3232;
+}
+
+/* Login form specific styles */
+.smc-login-captcha {
+	margin-bottom: 20px;
+}
+
+.smc-login-captcha .smc-captcha-field {
+	background-color: #fff;
+	border: 1px solid #dcdcde;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* Comments form specific styles */
+.smc-comment-captcha .smc-captcha-field,
+.smc-woocommerce-captcha .smc-captcha-field,
+.smc-woocommerce-review-captcha .smc-captcha-field {
+	margin: 20px 0;
+}
+
+/* WooCommerce specific styles */
+.woocommerce .smc-woocommerce-captcha .smc-captcha-field,
+.woocommerce .smc-woocommerce-review-captcha .smc-captcha-field {
+	background-color: #f8f8f8;
+	border-color: #e5e5e5;
+}
+
+.woocommerce .smc-captcha-question {
+	border-left-color: #96588a;
+	color: #96588a;
+}
+
+/* Formidable Forms specific styles */
+.frm_form_field.smc-formidable-captcha {
+	margin: 20px 0;
+}
+
+.frm_form_field.smc-formidable-captcha .smc-captcha-field {
+	margin: 0;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 782px) {
+	.smc-captcha-field {
+		padding: 12px;
+	}
+
+	.smc-captcha-label {
+		font-size: 13px;
+	}
+
+	.smc-captcha-question {
+		font-size: 15px;
+		padding: 8px;
+	}
+
+	.smc-captcha-question strong {
+		font-size: 17px;
+	}
+
+	.smc-captcha-input {
+		max-width: 100%;
+		padding: 10px 15px;
+		font-size: 18px;
+	}
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+	.smc-captcha-field {
+		background-color: #1e1e1e;
+		border-color: #3a3a3a;
+	}
+
+	.smc-captcha-label {
+		color: #e0e0e0;
+	}
+
+	.smc-captcha-question {
+		background-color: #2a2a2a;
+		color: #4a9eff;
+		border-left-color: #4a9eff;
+	}
+
+	.smc-captcha-input {
+		background-color: #2a2a2a;
+		border-color: #3a3a3a;
+		color: #e0e0e0;
+	}
+
+	.smc-captcha-input:focus {
+		border-color: #4a9eff;
+		box-shadow: 0 0 0 1px #4a9eff;
+	}
+}
+
+/* Accessibility improvements */
+.smc-captcha-input:focus-visible {
+	outline: 2px solid #0073aa;
+	outline-offset: 2px;
+}
+
+/* Error state */
+.smc-captcha-input.error {
+	border-color: #dc3232;
+}
+
+/* Loading state (if needed) */
+.smc-captcha-field.loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+	.smc-captcha-field {
+		border-width: 2px;
+	}
+
+	.smc-captcha-question {
+		border-left-width: 5px;
+	}
+}
+
+/* RTL support */
+html[dir="rtl"] .smc-captcha-question {
+	border-left: none;
+	border-right: 4px solid #0073aa;
+}
+
+html[dir="rtl"] .woocommerce .smc-captcha-question {
+	border-right-color: #96588a;
+}
+
+@media (prefers-color-scheme: dark) {
+	html[dir="rtl"] .smc-captcha-question {
+		border-right-color: #4a9eff;
+	}
+}
