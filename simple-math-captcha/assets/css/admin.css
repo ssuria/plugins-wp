@@ -1,0 +1,230 @@
+/**
+ * Simple Math CAPTCHA - Admin Styles
+ *
+ * @package SimpleMathCaptcha
+ */
+
+/* Settings page container */
+.wrap .smc-admin-info {
+	margin-top: 30px;
+	padding: 20px;
+	background-color: #f0f6fc;
+	border: 1px solid #c3d9ed;
+	border-radius: 4px;
+}
+
+.smc-admin-info h2 {
+	margin-top: 0;
+	color: #0073aa;
+}
+
+.smc-admin-info p {
+	margin: 10px 0;
+	line-height: 1.6;
+}
+
+/* Settings sections */
+#smc_general_section h2,
+#smc_locations_section h2,
+#smc_config_section h2,
+#smc_security_section h2 {
+	border-bottom: 2px solid #0073aa;
+	padding-bottom: 10px;
+	margin-top: 30px;
+}
+
+/* Form table improvements */
+.form-table th {
+	width: 220px;
+	padding: 20px 10px 20px 0;
+}
+
+.form-table td {
+	padding: 15px 10px;
+}
+
+.form-table td label {
+	display: inline-block;
+	margin: 5px 0;
+}
+
+/* Checkbox styling */
+.form-table input[type="checkbox"] {
+	margin-right: 8px;
+	vertical-align: middle;
+}
+
+/* Description text */
+.form-table .description {
+	display: block;
+	margin-top: 8px;
+	font-style: italic;
+	color: #666;
+}
+
+/* Operation checkboxes */
+.form-table td label[style*="display: block"] {
+	padding: 5px 0;
+}
+
+/* Number inputs */
+.form-table input[type="number"].small-text {
+	width: 80px;
+}
+
+/* Text inputs */
+.form-table input[type="text"].regular-text {
+	width: 100%;
+	max-width: 500px;
+}
+
+/* Select dropdowns */
+.form-table select {
+	min-width: 200px;
+	padding: 5px 8px;
+}
+
+/* Submit button area */
+.wrap form p.submit {
+	margin-top: 30px;
+	padding-top: 20px;
+	border-top: 1px solid #ddd;
+}
+
+/* Settings updated notice */
+.notice.notice-success {
+	margin-top: 20px;
+}
+
+/* Plugin action links */
+.plugins .plugin-action-buttons {
+	text-align: left;
+}
+
+/* Responsive admin styles */
+@media screen and (max-width: 782px) {
+	.form-table th,
+	.form-table td {
+		display: block;
+		width: 100%;
+		padding: 10px 0;
+	}
+
+	.form-table th {
+		padding-bottom: 5px;
+	}
+
+	.form-table input[type="text"].regular-text {
+		width: 100%;
+	}
+
+	.form-table select {
+		min-width: 100%;
+	}
+
+	.smc-admin-info {
+		padding: 15px;
+	}
+}
+
+/* Dark mode support for admin */
+@media (prefers-color-scheme: dark) {
+	.smc-admin-info {
+		background-color: #1e1e1e;
+		border-color: #3a3a3a;
+	}
+
+	.smc-admin-info h2 {
+		color: #4a9eff;
+	}
+
+	.smc-admin-info p {
+		color: #e0e0e0;
+	}
+
+	#smc_general_section h2,
+	#smc_locations_section h2,
+	#smc_config_section h2,
+	#smc_security_section h2 {
+		border-bottom-color: #4a9eff;
+		color: #e0e0e0;
+	}
+
+	.form-table .description {
+		color: #a0a0a0;
+	}
+}
+
+/* Help text styling */
+.smc-help-text {
+	display: inline-block;
+	margin-left: 5px;
+	color: #0073aa;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.smc-help-text:hover {
+	color: #005177;
+}
+
+/* Section descriptions */
+#smc_general_section p,
+#smc_locations_section p,
+#smc_config_section p,
+#smc_security_section p {
+	margin: 10px 0 20px;
+	font-size: 13px;
+	color: #666;
+}
+
+/* Highlight required fields */
+.form-table .required {
+	color: #dc3232;
+	font-weight: 600;
+}
+
+/* Success/Error indicators */
+.smc-status-indicator {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	margin-right: 5px;
+	vertical-align: middle;
+}
+
+.smc-status-indicator.active {
+	background-color: #46b450;
+}
+
+.smc-status-indicator.inactive {
+	background-color: #dc3232;
+}
+
+/* Settings groups */
+.smc-setting-group {
+	padding: 15px;
+	background-color: #fafafa;
+	border: 1px solid #e5e5e5;
+	border-radius: 4px;
+	margin-bottom: 15px;
+}
+
+.smc-setting-group h4 {
+	margin-top: 0;
+	margin-bottom: 10px;
+	font-size: 14px;
+}
+
+/* Plugin version badge */
+.smc-admin-info strong {
+	color: #0073aa;
+}
+
+/* Focus styles for accessibility */
+.form-table input:focus,
+.form-table select:focus {
+	outline: 2px solid #0073aa;
+	outline-offset: 2px;
+}
