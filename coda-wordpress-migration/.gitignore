@@ -1,0 +1,17 @@
+# Archivo de configuración con credenciales reales
+config.php
+
+# Logs de migración
+migration.log
+*.log
+
+# Archivos temporales de PHP
+*.tmp
+*.cache
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
