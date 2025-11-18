@@ -1,0 +1,32 @@
+# Dependencies
+/vendor/
+composer.lock
+
+# Testing
+/coverage/
+.phpunit.result.cache
+/tests/wp-tests-config-local.php
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# WordPress
+/wordpress/
+/wp-content/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+Thumbs.db
+.Spotlight-V100
+.Trashes
